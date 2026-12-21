@@ -11,7 +11,7 @@ st.set_page_config(
     layout="wide"
 )
 
-demo_mode = os.getenv("DEMO_MODE", "false") == "true"
+demo_mode = os.getenv("DEMO_MODE", "true") == "true"
 
 if not demo_mode:
     initialize_database()
